@@ -11,6 +11,4 @@ HCLK    = PCLK = 26 MHz
 
 Configures the low power potentiostat loop for electrochemical sensing
 Demonstrates the low power AFE configuration for minimal power consumption
-Results are output via the serial port (UART)
-	 UART settings: 230400 baud, 8 data bits, no parity, 1 stop bit
 Uses the AD5940 library for AFE peripheral initialization and control
